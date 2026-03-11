@@ -51,7 +51,7 @@ export const confluenceSearchPagesTool = createTool({
 			z.object({
 				id: z.string(),
 				title: z.string(),
-				url: z.string(),
+				url: z.string().optional(),
 			}),
 		),
 		total: z.number().describe("検索結果の総数"),
